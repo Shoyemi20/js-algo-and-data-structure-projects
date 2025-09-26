@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RPG Creature Search</title>
+  <!-- (Optional) add a CSS file later -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <main class="container">
+    <h1>RPG Creature Search</h1>
+
+    <!-- Search Bar -->
+    <div class="search">
+      <label for="search-input">Name or ID:</label>
+      <input id="search-input" type="text" placeholder="e.g. Pyrolynx or 2" required />
+      <button id="search-button" type="button">Search</button>
+    </div>
+
+    <!-- Creature Card -->
+    <section class="card" aria-live="polite">
+      <!-- Image (not required by tests, but handy) -->
+      <img id="creature-image" alt="" />
+
+      <!-- Basic info -->
+      <h2 id="creature-name"></h2>
+      <p id="creature-id"></p>
+      <p id="weight"></p>
+      <p id="height"></p>
+
+      <!-- Types -->
+      <div>
+        <h3>Types</h3>
+        <div id="types"></div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats">
+        <p><strong>HP:</strong> <span id="hp"></span></p>
+        <p><strong>Attack:</strong> <span id="attack"></span></p>
+        <p><strong>Defense:</strong> <span id="defense"></span></p>
+        <p><strong>Special Attack:</strong> <span id="special-attack"></span></p>
+        <p><strong>Special Defense:</strong> <span id="special-defense"></span></p>
+        <p><strong>Speed:</strong> <span id="speed"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- We'll add JS next -->
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Title styling */
+h1 {
+    color: brown;
+    margin-top: 20px;
+}
+
+/* Game container styling */
+#gameContainer {
+    width: 800px;
+    height: 400px;
+    background-color: #fff;
+    border: 3px solid brown;
+    margin: 20px auto;
+    position: relative;
+}
+
+/* Player styling */
+#player {
+    width: 40px;
+    height: 40px;
+    background-color: brown;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+/* Checkpoint styling */
+.checkpoint {
+    width: 40px;
+    height: 40px;
+    background-color: #d2b48c; /* light brown */
+    position: absolute;
+    bottom: 0;
+}
+
+/* Message box styling */
+#messageBox {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f8e0c6; /* soft brown */
+    border: 2px solid brown;
+    border-radius: 8px;
+    display: none;
+}
